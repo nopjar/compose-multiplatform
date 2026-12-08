@@ -1,0 +1,71 @@
+{
+    "name": "MultipleComponents-NoVectorGraphics",
+    "frameBudget": "PT0.008333333S",
+    "conditions": {
+        "frameCount": 1000,
+        "warmupCount": 0
+    },
+    "averageFrameInfo": {
+        "cpuTime": "PT0.002938673S",
+        "gpuTime": "PT0.001423560S"
+    },
+    "averageFPSInfo": {
+        "fps": 229.24030887895154
+    },
+    "percentileCPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.023924034S"
+        },
+        {
+            "percentile": 0.02,
+            "average": "PT0.014363791S"
+        },
+        {
+            "percentile": 0.05,
+            "average": "PT0.008042777S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.005676761S"
+        },
+        {
+            "percentile": 0.25,
+            "average": "PT0.004060359S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.003403515S"
+        }
+    ],
+    "percentileGPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.002175212S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.001848097S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.001548429S"
+        }
+    ],
+    "noBufferingMissedFrames": {
+        "count": 2,
+        "ratio": 0.002
+    },
+    "doubleBufferingMissedFrames": {
+        "count": 2,
+        "ratio": 0.002
+    },
+    "memoryStats": {
+        "baselineHeapBytes": 13574240,
+        "peakHeapBytes": 57142128,
+        "retainedHeapBytes": 57142944,
+        "baselineProcessBytes": 176078848,
+        "peakProcessBytes": 356696064,
+        "retainedProcessBytes": 356696064
+    }
+}

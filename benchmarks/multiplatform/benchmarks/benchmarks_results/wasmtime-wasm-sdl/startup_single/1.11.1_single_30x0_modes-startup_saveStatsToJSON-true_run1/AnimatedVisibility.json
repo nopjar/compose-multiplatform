@@ -1,0 +1,90 @@
+{
+  "name": "AnimatedVisibility",
+  "frameBudget": "PT0.008333333S",
+  "conditions": {
+    "frameCount": 30,
+    "warmupCount": 0
+  },
+  "averageFrameInfo": {
+    "cpuTime": "PT0.016693917S",
+    "gpuTime": "PT0S"
+  },
+  "averageFPSInfo": {
+    "fps": 0
+  },
+  "percentileCPUAverage": [
+    {
+      "percentile": 0.01,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.02,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.05,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.1,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.25,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.5,
+      "average": "PT9999999999999H"
+    }
+  ],
+  "percentileGPUAverage": [
+    {
+      "percentile": 0.01,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.1,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.5,
+      "average": "PT9999999999999H"
+    }
+  ],
+  "noBufferingMissedFrames": {
+    "count": 30,
+    "ratio": 1
+  },
+  "doubleBufferingMissedFrames": {
+    "count": 30,
+    "ratio": 1
+  },
+  "startupTimeInfo": {
+    "timeFromMainToFirstFrame": "PT0.028166792S",
+    "timeOfFirstFrame": "PT0.016693917S",
+    "timeToNthFrame": "PT0.068580292S",
+    "nthFrameCount": 30,
+    "longestFrames": [
+      "PT0.009602917S",
+      "PT0.006666542S",
+      "PT0.006301959S"
+    ],
+    "memoryInfo": {
+      "initialHeapBytes": 32922176,
+      "firstFrameHeapBytes": 33443312,
+      "peakHeapBytes": 33872624,
+      "initialProcessBytes": 58573784,
+      "firstFrameProcessBytes": 322307056,
+      "peakProcessBytes": 492372976
+    }
+  },
+  "memoryStats": {
+    "baselineHeapBytes": 32922176,
+    "peakHeapBytes": 33871776,
+    "retainedHeapBytes": 33870672,
+    "baselineProcessBytes": 58557400,
+    "peakProcessBytes": 492372976,
+    "retainedProcessBytes": 492372976
+  }
+}

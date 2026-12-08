@@ -1,0 +1,71 @@
+{
+    "name": "LazyGrid",
+    "frameBudget": "PT0.008333333S",
+    "conditions": {
+        "frameCount": 1000,
+        "warmupCount": 0
+    },
+    "averageFrameInfo": {
+        "cpuTime": "PT0.005429256S",
+        "gpuTime": "PT0.001048116S"
+    },
+    "averageFPSInfo": {
+        "fps": 154.38359160637043
+    },
+    "percentileCPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.019010973S"
+        },
+        {
+            "percentile": 0.02,
+            "average": "PT0.014148654S"
+        },
+        {
+            "percentile": 0.05,
+            "average": "PT0.010356816S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.008657513S"
+        },
+        {
+            "percentile": 0.25,
+            "average": "PT0.007147588S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.006243162S"
+        }
+    ],
+    "percentileGPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.002844715S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.001855153S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.001333009S"
+        }
+    ],
+    "noBufferingMissedFrames": {
+        "count": 45,
+        "ratio": 0.045
+    },
+    "doubleBufferingMissedFrames": {
+        "count": 19,
+        "ratio": 0.019
+    },
+    "memoryStats": {
+        "baselineHeapBytes": 15890608,
+        "peakHeapBytes": 112018560,
+        "retainedHeapBytes": 83440832,
+        "baselineProcessBytes": 178470912,
+        "peakProcessBytes": 416251904,
+        "retainedProcessBytes": 409387008
+    }
+}

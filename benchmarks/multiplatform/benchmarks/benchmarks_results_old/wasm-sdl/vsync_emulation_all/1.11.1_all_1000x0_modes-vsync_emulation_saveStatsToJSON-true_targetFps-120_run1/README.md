@@ -1,0 +1,1 @@
+This run had a bug where quadratic acceleration was a thing by accident.

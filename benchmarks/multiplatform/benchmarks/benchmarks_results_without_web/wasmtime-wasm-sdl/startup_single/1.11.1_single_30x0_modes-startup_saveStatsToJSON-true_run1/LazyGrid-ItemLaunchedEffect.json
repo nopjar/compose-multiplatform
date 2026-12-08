@@ -1,0 +1,90 @@
+{
+  "name": "LazyGrid-ItemLaunchedEffect",
+  "frameBudget": "PT0.008333333S",
+  "conditions": {
+    "frameCount": 30,
+    "warmupCount": 0
+  },
+  "averageFrameInfo": {
+    "cpuTime": "PT0.470810291S",
+    "gpuTime": "PT0S"
+  },
+  "averageFPSInfo": {
+    "fps": 0
+  },
+  "percentileCPUAverage": [
+    {
+      "percentile": 0.01,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.02,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.05,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.1,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.25,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.5,
+      "average": "PT9999999999999H"
+    }
+  ],
+  "percentileGPUAverage": [
+    {
+      "percentile": 0.01,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.1,
+      "average": "PT9999999999999H"
+    },
+    {
+      "percentile": 0.5,
+      "average": "PT9999999999999H"
+    }
+  ],
+  "noBufferingMissedFrames": {
+    "count": 30,
+    "ratio": 1
+  },
+  "doubleBufferingMissedFrames": {
+    "count": 30,
+    "ratio": 1
+  },
+  "startupTimeInfo": {
+    "timeFromMainToFirstFrame": "PT0.495359458S",
+    "timeOfFirstFrame": "PT0.470810291S",
+    "timeToNthFrame": "PT9.024806584S",
+    "nthFrameCount": 30,
+    "longestFrames": [
+      "PT0.341243333S",
+      "PT0.338406167S",
+      "PT0.337324542S"
+    ],
+    "memoryInfo": {
+      "initialHeapBytes": 38522288,
+      "firstFrameHeapBytes": 40452288,
+      "peakHeapBytes": 46453088,
+      "initialProcessBytes": 66307032,
+      "firstFrameProcessBytes": 522159088,
+      "peakProcessBytes": 656098360
+    }
+  },
+  "memoryStats": {
+    "baselineHeapBytes": 38522288,
+    "peakHeapBytes": 46453088,
+    "retainedHeapBytes": 46452352,
+    "baselineProcessBytes": 66307032,
+    "peakProcessBytes": 656098360,
+    "retainedProcessBytes": 656098360
+  }
+}

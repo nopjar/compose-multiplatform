@@ -1,0 +1,1 @@
+Having vsync_emulated_single doesn't make much sense as it uses non-gpu graphics on macos

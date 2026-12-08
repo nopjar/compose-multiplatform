@@ -1,0 +1,1 @@
+run2 has `SDL_GL_SetSwapInterval(1);` set by hand in `/Users/dustin.feucht/projects/compose-multiplatform/benchmarks/multiplatform/benchmarks/runtimes/core/skiko_sdl_core.cpp`

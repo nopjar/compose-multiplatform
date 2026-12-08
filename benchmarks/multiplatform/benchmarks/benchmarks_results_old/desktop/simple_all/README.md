@@ -1,0 +1,1 @@
+Should not be used to compare against wasm-sdl as desktop headless does not support for hardware acceleration.

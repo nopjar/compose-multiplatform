@@ -1,0 +1,1 @@
+Can be used in comparison for wasm-sdl as real mode should have hardware acceleration capabilities.

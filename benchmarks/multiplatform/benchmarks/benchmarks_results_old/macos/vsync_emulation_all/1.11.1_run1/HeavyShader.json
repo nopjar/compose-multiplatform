@@ -1,0 +1,68 @@
+{
+    "name": "HeavyShader",
+    "frameBudget": "PT0.008333333S",
+    "conditions": {
+        "frameCount": 1000,
+        "warmupCount": 0
+    },
+    "averageFrameInfo": null,
+    "averageFPSInfo": {
+        "fps": 0.0
+    },
+    "percentileCPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.011172002S"
+        },
+        {
+            "percentile": 0.02,
+            "average": "PT0.010600315S"
+        },
+        {
+            "percentile": 0.05,
+            "average": "PT0.010049522S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.009531964S"
+        },
+        {
+            "percentile": 0.25,
+            "average": "PT0.008817188S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.008372555S"
+        }
+    ],
+    "percentileGPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.023206291S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.021598199S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.018857926S"
+        }
+    ],
+    "noBufferingMissedFrames": {
+        "count": 1000,
+        "ratio": 1.0
+    },
+    "doubleBufferingMissedFrames": {
+        "count": 1000,
+        "ratio": 1.0
+    },
+    "memoryStats": {
+        "baselineHeapBytes": 79396864,
+        "peakHeapBytes": 102563840,
+        "retainedHeapBytes": 102563840,
+        "baselineProcessBytes": 79396864,
+        "peakProcessBytes": 102563840,
+        "retainedProcessBytes": 102563840
+    }
+}

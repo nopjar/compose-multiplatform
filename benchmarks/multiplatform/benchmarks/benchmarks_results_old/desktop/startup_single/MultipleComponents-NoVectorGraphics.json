@@ -1,0 +1,91 @@
+{
+    "name": "MultipleComponents-NoVectorGraphics",
+    "frameBudget": "PT0.008333333S",
+    "conditions": {
+        "frameCount": 30,
+        "warmupCount": 0
+    },
+    "averageFrameInfo": {
+        "cpuTime": "PT0.015610417S",
+        "gpuTime": "PT0S"
+    },
+    "averageFPSInfo": {
+        "fps": 0.0
+    },
+    "percentileCPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.003470125S"
+        },
+        {
+            "percentile": 0.02,
+            "average": "PT0.002876458S"
+        },
+        {
+            "percentile": 0.05,
+            "average": "PT0.002876458S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.002536572S"
+        },
+        {
+            "percentile": 0.25,
+            "average": "PT0.002282656S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.002038742S"
+        }
+    ],
+    "percentileGPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0S"
+        }
+    ],
+    "noBufferingMissedFrames": {
+        "count": 0,
+        "ratio": 0.0
+    },
+    "doubleBufferingMissedFrames": {
+        "count": 0,
+        "ratio": 0.0
+    },
+    "startupTimeInfo": {
+        "timeToMain": "PT0.029961458S",
+        "timeFromMainToFirstFrame": "PT1.180677084S",
+        "timeOfFirstFrame": "PT0.015610417S",
+        "timeToNthFrame": "PT0.504030958S",
+        "nthFrameCount": 30,
+        "longestFrames": [
+            "PT0.003470125S",
+            "PT0.002282791S",
+            "PT0.002218541S"
+        ],
+        "memoryInfo": {
+            "initialHeapBytes": 351518720,
+            "firstFrameHeapBytes": 357056512,
+            "peakHeapBytes": 361152512,
+            "initialProcessBytes": 351518720,
+            "firstFrameProcessBytes": 357056512,
+            "peakProcessBytes": 361152512
+        }
+    },
+    "memoryStats": {
+        "baselineHeapBytes": 351518720,
+        "peakHeapBytes": 361152512,
+        "retainedHeapBytes": 361152512,
+        "baselineProcessBytes": 351518720,
+        "peakProcessBytes": 361152512,
+        "retainedProcessBytes": 361152512
+    }
+}

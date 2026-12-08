@@ -1,0 +1,71 @@
+{
+    "name": "CanvasDrawing",
+    "frameBudget": "PT0.008333333S",
+    "conditions": {
+        "frameCount": 1000,
+        "warmupCount": 0
+    },
+    "averageFrameInfo": {
+        "cpuTime": "PT0.009447733S",
+        "gpuTime": "PT0S"
+    },
+    "averageFPSInfo": {
+        "fps": 105.84548727673968
+    },
+    "percentileCPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.013636363S"
+        },
+        {
+            "percentile": 0.02,
+            "average": "PT0.011111110S"
+        },
+        {
+            "percentile": 0.05,
+            "average": "PT0.009477123S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.008910890S"
+        },
+        {
+            "percentile": 0.25,
+            "average": "PT0.008565736S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.008449766S"
+        }
+    ],
+    "percentileGPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0S"
+        }
+    ],
+    "noBufferingMissedFrames": {
+        "count": 7,
+        "ratio": 0.007
+    },
+    "doubleBufferingMissedFrames": {
+        "count": 7,
+        "ratio": 0.007
+    },
+    "memoryStats": {
+        "baselineHeapBytes": 239042560,
+        "peakHeapBytes": 374636544,
+        "retainedHeapBytes": 375799808,
+        "baselineProcessBytes": 239042560,
+        "peakProcessBytes": 374636544,
+        "retainedProcessBytes": 375799808
+    }
+}

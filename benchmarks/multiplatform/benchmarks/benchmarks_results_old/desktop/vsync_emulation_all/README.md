@@ -1,0 +1,1 @@
+Does use non-GPU graphic context due to OS.

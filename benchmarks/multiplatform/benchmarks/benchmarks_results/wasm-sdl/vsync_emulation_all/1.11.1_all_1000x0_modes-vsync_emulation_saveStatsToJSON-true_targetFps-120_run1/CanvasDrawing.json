@@ -1,0 +1,68 @@
+{
+    "name": "CanvasDrawing",
+    "frameBudget": "PT0.008333333S",
+    "conditions": {
+        "frameCount": 1000,
+        "warmupCount": 0
+    },
+    "averageFrameInfo": null,
+    "averageFPSInfo": {
+        "fps": 0.0
+    },
+    "percentileCPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.020131631S"
+        },
+        {
+            "percentile": 0.02,
+            "average": "PT0.017964890S"
+        },
+        {
+            "percentile": 0.05,
+            "average": "PT0.015921050S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.014946486S"
+        },
+        {
+            "percentile": 0.25,
+            "average": "PT0.014117941S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.013652904S"
+        }
+    ],
+    "percentileGPUAverage": [
+        {
+            "percentile": 0.01,
+            "average": "PT0.004274806S"
+        },
+        {
+            "percentile": 0.1,
+            "average": "PT0.002035844S"
+        },
+        {
+            "percentile": 0.5,
+            "average": "PT0.001324143S"
+        }
+    ],
+    "noBufferingMissedFrames": {
+        "count": 1000,
+        "ratio": 1.0
+    },
+    "doubleBufferingMissedFrames": {
+        "count": 999,
+        "ratio": 0.999
+    },
+    "memoryStats": {
+        "baselineHeapBytes": 17286176,
+        "peakHeapBytes": 49697328,
+        "retainedHeapBytes": 26920168,
+        "baselineProcessBytes": 265043968,
+        "peakProcessBytes": 377552896,
+        "retainedProcessBytes": 339099648
+    }
+}
